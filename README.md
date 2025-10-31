@@ -1,0 +1,1 @@
+[Minimalist-recipe-sharing-app](https://www.figma.com/proto/gnMoEpf0vW9b9ITk6Zam6M/arunkumar1762004-s-team-library?node-id=3328-3&p=f&t=C7YSZxju2qpYsUhH-1&scaling=scale-down&content-scaling=fixed&page-id=3312%3A2&starting-point-node-id=3331%3A12)
